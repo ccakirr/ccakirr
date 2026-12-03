@@ -17,7 +17,6 @@ I enjoy moving across disciplines, learning new technologies, and connecting dif
 
 In the long term, my goal is to combine artificial intelligence, strong software engineering fundamentals, systems thinking, and analytical reasoning to build scalable, intelligent systems with real-world impact.
 
----
 
 ## 🛠 Tech Stack
 
