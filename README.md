@@ -73,7 +73,6 @@ In the long term, my goal is to combine artificial intelligence, strong software
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 </p>
 
----
 
 ## 🎓 Education
 
@@ -81,13 +80,11 @@ In the long term, my goal is to combine artificial intelligence, strong software
 - **İstanbul University** — Economics *(2026 – Present)*
 - **42 İstanbul** — Core Curriculum *(2025 – 2026)*
 
----
 
 ## 📍 Location
 
 Istanbul, Türkiye
 
----
 
 ## 🤝 Open To
 
